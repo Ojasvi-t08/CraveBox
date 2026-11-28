@@ -30,7 +30,7 @@ CraveBox/
 │   ├── style.css
 │   └── script.js
 ├── README.md
-└── .gitignore
+
 ```
 
 ## 5. How to Run Locally
